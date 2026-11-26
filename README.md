@@ -3,8 +3,6 @@
 
 Mi experiencia profesional está vinculada a operaciones logísticas, control de inventarios y gestión de bodegas.
 
-En Antalis Chile trabajé en distintas funciones, desde Operador Logístico hasta Supervisor de Logística y Facturación. Ahí conocí de cerca los problemas que pueden aparecer entre el movimiento físico de los materiales, la documentación y los registros en SAP.
-
 Actualmente estoy profundizando en SQL Server (T-SQL), Power BI y estructuras de SAP MM / S/4HANA para analizar esos procesos desde los datos.
 
 ---

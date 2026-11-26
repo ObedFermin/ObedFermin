@@ -1,36 +1,28 @@
 # Obed Fermin Carrillo
+### Ingeniero Industrial | Logística, Inventarios y Analítica de Datos
 
-### Ingeniero Industrial | Analítica Operacional, Inventarios MRO & Supply Chain
+Mi experiencia profesional está vinculada a operaciones logísticas, control de inventarios y gestión de bodegas.
 
-Profesional enfocado en la trazabilidad de procesos operacionales, control de inventarios MRO y conciliación entre el flujo físico y los registros sistémicos en **SAP MM / S/4HANA**. Combino experiencia práctica en operaciones logísticas con análisis de datos en **SQL Server (T-SQL)** y **Power BI** para detectar desviaciones transaccionales, sanear diferencias de stock y optimizar la disponibilidad de materiales.
+En Antalis Chile trabajé en distintas funciones, desde Operador Logístico hasta Supervisor de Logística y Facturación. Ahí conocí de cerca los problemas que pueden aparecer entre el movimiento físico de los materiales, la documentación y los registros en SAP.
 
----
-
-### 🎯 Núcleo de Especialidad & Control Operacional
-
-- **Control de Inventarios MRO & Procesos:** Conciliación de movimientos de stock, trazabilidad físico vs. sistema, validación *3-Way Match* (OC – Recepción – Factura), gestión de cuentas puente EM/RF (`MR11`), logística inversa (guías `ZDDF`) e imputación de mermas por centro de costo (`CECO`).
-- **Analítica Operacional & Modelamiento SQL:** Diseño de consultas, vistas de control y procedimientos almacenados en Microsoft SQL Server (T-SQL) para cruzar altos volúmenes transaccionales, detectar anomalías y asegurar la calidad del dato (*Data Quality*).
-- **Inteligencia de Negocios & Control de Gestión:** Modelado dimensional y semántico en Microsoft Power BI (DAX), tableros ejecutivos bajo estándar visual IBCS y monitoreo de indicadores críticos (OTIF, *Lead Times*, rotación y antigüedad de stock).
+Actualmente estoy profundizando en SQL Server (T-SQL), Power BI y estructuras de SAP MM / S/4HANA para analizar esos procesos desde los datos.
 
 ---
 
-### 🛠 Entorno de Trabajo & Herramientas
+### ¿En qué estoy trabajando?
+- Control y conciliación de inventarios.
+- Análisis de compras y abastecimiento MRO.
+- Conciliación 3-Way Match: Orden de Compra, Recepción y Factura.
+- Consultas SQL para revisar movimientos y diferencias de stock.
+- Reportes en Power BI para analizar OTIF, Lead Times y rotación de inventarios.
 
-- **ERP & Logística:** SAP MM / S/4HANA (y WMS), estructuras transaccionales (`EKKO`, `EKPO`, `EKBE`, `RBKP/RSEG`, `MARD`, `MATDOC`), SimpliRoute.
-- **Bases de Datos & Analítica:** Microsoft SQL Server (SSMS), Transact-SQL (T-SQL), Power BI Desktop, Python (análisis y extracción de datos).
-- **Metodología de Control:** Conciliación *3-Way Match*, Saneamiento Documental, Control Interno Operacional, Prevención de Mermas y Trazabilidad End-to-End.
+### Proyecto principal
+**[MiningMRO_Engine](https://github.com/ObedFermin/MiningMRO_Engine)**  
+Proyecto independiente que desarrollo con SQL Server y Power BI. Utiliza estructuras de SAP MM / S/4HANA para simular procesos de compras e inventarios, revisar inconsistencias documentales y analizar diferencias transaccionales. El objetivo es conectar mi experiencia en operaciones con herramientas de análisis de datos y control de gestión.
+
+### Herramientas
+`SAP MM / S/4HANA` · `SQL Server` · `T-SQL` · `Power BI`
 
 ---
 
-### 💼 Proyectos Destacados
-
-- **[MiningMRO_Engine](https://github.com/ObedFermin/MiningMRO_Engine):** Motor relacional y entorno analítico desarrollado en T-SQL y Power BI sobre estructuras de SAP MM / S/4HANA (`EKKO`, `EKPO`, `EKBE`, `RBKP/RSEG`, `MARD`, `MATDOC`) para auditar compras MRO, netear movimientos contables (`SHKZG`), aislar descalces documentales y detectar desviaciones de precio frente a contratos marco.
-
----
-
-### 📫 Contacto & Portafolio
-
-- 🌐 **Portafolio Web:** [obedfermin.github.io](https://obedfermin.github.io/)
-- 💼 **LinkedIn:** [linkedin.com/in/obedfermin](https://www.linkedin.com/in/obedfermin/)
-- 📩 **Correo:** [obedfermincl14@gmail.com](mailto:obedfermincl14@gmail.com)
-- 📍 **Ubicación:** Santiago, Chile
+🌐 **Portafolio:** [obedfermin.github.io](https://obedfermin.github.io/) · 💼 **LinkedIn:** [linkedin.com/in/obedfermin](https://www.linkedin.com/in/obedfermin/) · 📩 **Contacto:** obedfermincl14@gmail.com
